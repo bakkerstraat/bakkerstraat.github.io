@@ -227,9 +227,28 @@
         grid-template-columns: 1fr;
       }
     }
+  
+    .topnav{background:#0f1117;border-bottom:1px solid #1e2329;padding:0 24px;display:flex;align-items:center;position:sticky;top:0;z-index:100;overflow-x:auto;font-family:'JetBrains Mono',monospace;line-height:normal}
+    .topnav a{text-decoration:none;white-space:nowrap}
+    .topnav .nav-logo{font-size:13px;font-weight:700;color:#e6edf3;letter-spacing:.06em;padding:14px 20px 14px 0;border-right:1px solid #1e2329;margin-right:8px}
+    .topnav .nav-logo em{color:#3fb950;font-style:normal}
+    .topnav .nav-tab{display:block;padding:14px 16px;color:#6e7681;font-size:11px;letter-spacing:.05em;border-bottom:2px solid transparent}
+    .topnav .nav-tab:hover{color:#c9d1d9}
+    .topnav .nav-tab.active{color:#3fb950;border-bottom-color:#3fb950}
+    .topnav .nav-right{margin-left:auto;padding-left:12px}
+    .topnav .nav-right a{color:#6e7681;font-size:11px}
+    .topnav .nav-right a:hover{color:#c9d1d9}
   </style>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 </head>
 <body>
+  <div class="topnav">
+    <a class="nav-logo" href="/">◈ <em>bakkerstraat</em></a>
+    <a class="nav-tab" href="/tracker.html">Metal / Crypto</a>
+    <a class="nav-tab" href="/backtest.html">Strategy Testing</a>
+    <a class="nav-tab" href="/adoption-pulse/">Adoption Pulse</a>
+    <div class="nav-right"><a href="https://github.com/bakkerstraat" target="_blank">GitHub ↗</a></div>
+  </div>
   <div class="bg-gradient"></div>
   
   <div class="container">
