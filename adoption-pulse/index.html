@@ -47,9 +47,24 @@ th:first-child,td:first-child{text-align:left}
 .warn{border-left:2px solid var(--amber);padding-left:10px;color:var(--mut);font-size:11px}
 footer{color:var(--mut);font-size:11px;border-top:1px solid var(--line);padding-top:10px;margin-top:8px}
 a{color:var(--blue)}
+.topnav{background:#0f1117;border-bottom:1px solid #1e2329;padding:0 24px;display:flex;align-items:center;position:sticky;top:0;z-index:100;overflow-x:auto}
+.topnav .nav-logo{font-size:13px;font-weight:700;color:#e6edf3;letter-spacing:.06em;padding:14px 20px 14px 0;border-right:1px solid #1e2329;margin-right:8px;text-decoration:none;white-space:nowrap}
+.topnav .nav-logo em{color:#3fb950;font-style:normal}
+.topnav .nav-tab{display:block;padding:14px 16px;color:#6e7681;text-decoration:none;font-size:11px;letter-spacing:.05em;border-bottom:2px solid transparent;white-space:nowrap}
+.topnav .nav-tab:hover{color:#c9d1d9}
+.topnav .nav-tab.active{color:#3fb950;border-bottom-color:#3fb950}
+.topnav .nav-right{margin-left:auto;padding-left:12px}
+.topnav .nav-right a{color:#6e7681;font-size:11px;text-decoration:none;white-space:nowrap}
 </style>
 </head>
 <body>
+<nav class="topnav">
+  <a class="nav-logo" href="/">◈ <em>bakkerstraat</em></a>
+  <a class="nav-tab" href="/tracker.html">Metal / Crypto</a>
+  <a class="nav-tab" href="/backtest.html">Strategy Testing</a>
+  <a class="nav-tab active" href="/adoption-pulse/">Adoption Pulse</a>
+  <div class="nav-right"><a href="https://github.com/bakkerstraat" target="_blank">GitHub ↗</a></div>
+</nav>
 <div class="wrap">
 <header>
   <div><h1>BTC <span>ADOPTION PULSE</span> / NEXT-ATH MODEL</h1>
