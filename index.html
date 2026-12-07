@@ -160,9 +160,31 @@
     }
     
     .project-icon {
-      font-size: 4em;
-      margin-bottom: 20px;
-      display: block;
+      width: 64px;
+      height: 64px;
+      margin: 0 auto 24px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(0, 212, 255, 0.25);
+      background: rgba(0, 212, 255, 0.04);
+      color: var(--primary);
+      transition: all 0.3s ease;
+    }
+
+    .project-icon svg {
+      width: 34px;
+      height: 34px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.5;
+      stroke-linecap: square;
+      stroke-linejoin: miter;
+    }
+
+    .project-card:hover .project-icon {
+      border-color: var(--primary);
+      background: rgba(0, 212, 255, 0.1);
     }
     
     .project-title {
@@ -247,6 +269,7 @@
     <a class="nav-tab" href="/tracker.html">Metal / Crypto</a>
     <a class="nav-tab" href="/backtest.html">Strategy Testing</a>
     <a class="nav-tab" href="/adoption-pulse/">Adoption Pulse</a>
+    <a class="nav-tab" href="/perp-sentiment/">Perp Sentiment</a>
     <div class="nav-right"><a href="https://github.com/bakkerstraat" target="_blank">GitHub ↗</a></div>
   </div>
   <div class="bg-gradient"></div>
@@ -269,6 +292,7 @@
       <a href="tracker.html" class="nav-btn">Metal-Crypto Tracker</a>
       <a href="backtest.html" class="nav-btn">Strategy Testing</a>
       <a href="adoption-pulse/" class="nav-btn">Adoption Pulse</a>
+      <a href="perp-sentiment/" class="nav-btn">Perp Sentiment</a>
     </nav>
     
     <!-- Projects Section -->
@@ -277,7 +301,7 @@
       
       <div class="projects-grid">
         <div class="project-card">
-          <span class="project-icon">🎹</span>
+          <span class="project-icon"><svg viewBox="0 0 32 32"><path d="M3 16h3M8 11v10M12 6v20M16 12v8M20 8v16M24 13v6M27 16h2"/></svg></span>
           <h3 class="project-title">Bakkerstraat</h3>
           <p class="project-description">
             Electronic music
@@ -286,7 +310,7 @@
         </div>
         
         <div class="project-card">
-          <span class="project-icon">🔊</span>
+          <span class="project-icon"><svg viewBox="0 0 32 32"><path d="M3 16c3-9 6-9 8.5 0s5.5 9 8.5 0 5.5-9 9 0"/><path d="M3 27h26" opacity=".4"/><path d="M3 5h26" opacity=".4"/></svg></span>
           <h3 class="project-title">Audio Tech</h3>
           <p class="project-description">
             Experiments in spatial audio, VST development, and 
@@ -295,7 +319,7 @@
         </div>
         
         <div class="project-card">
-          <span class="project-icon">📊</span>
+          <span class="project-icon"><svg viewBox="0 0 32 32"><path d="M8 5v4M8 21v5M24 4v5M24 18v5M16 9v3M16 24v3"/><rect x="5" y="9" width="6" height="12"/><rect x="13" y="12" width="6" height="12"/><rect x="21" y="9" width="6" height="9"/></svg></span>
           <h3 class="project-title">Metal-Crypto Tracker</h3>
           <p class="project-description">
             Real-time price monitoring for gold, silver, and Bitcoin 
@@ -305,7 +329,7 @@
         </div>
 
         <div class="project-card">
-          <span class="project-icon">📈</span>
+          <span class="project-icon"><svg viewBox="0 0 32 32"><path d="M4 4v24h24"/><path d="M8 22l5-6 4 3 5-8 5-4"/><path d="M23 7h4v4"/></svg></span>
           <h3 class="project-title">Strategy Testing</h3>
           <p class="project-description">
             Backtesting crypto signals — Fear & Greed, funding rates, MVRV Z-Score 
@@ -315,13 +339,23 @@
         </div>
 
         <div class="project-card">
-          <span class="project-icon">🧭</span>
+          <span class="project-icon"><svg viewBox="0 0 32 32"><path d="M2 17h7l3-9 4 17 3-11 2 3h9"/></svg></span>
           <h3 class="project-title">Adoption Pulse</h3>
           <p class="project-description">
             Next BTC cycle-peak model: cycle ROI vs on-chain adoption and ETF demand,
             re-estimated every week.
           </p>
           <a href="adoption-pulse/" class="project-link">Open Model →</a>
+        </div>
+
+        <div class="project-card">
+          <span class="project-icon"><svg viewBox="0 0 32 32"><path d="M16 3v26"/><rect x="4" y="8" width="12" height="5"/><rect x="16" y="19" width="12" height="5"/><path d="M4 16h24" opacity=".4"/></svg></span>
+          <h3 class="project-title">Perp Sentiment</h3>
+          <p class="project-description">
+            Live Binance perpetuals: accounts long vs short, top-trader positioning,
+            open interest regime and funding for the main coins.
+          </p>
+          <a href="perp-sentiment/" class="project-link">Open Dashboard →</a>
         </div>
       </div>
     </section>
